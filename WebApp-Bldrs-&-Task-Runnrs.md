@@ -52,7 +52,7 @@ The JavaScript Task Runner
 The streaming build system
 
 ### [ babel ](https://github.com/sshyran/babel )
-
+Babel is a compiler for writing next generation JavaScript.
 
 
 ### [  ](https://github.com/sshyran/ )
