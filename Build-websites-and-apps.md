@@ -20,3 +20,34 @@ The Expo platform for making cross-platform mobile apps
 ### [NativeBase](https://github.com/sshyran/NativeBase)
 Essential cross-platform UI components for React Native
 
+### [fuse-box](https://github.com/sshyran/fuse-box)
+A blazing fast js bundler/loader with a comprehensive API 
+
+
+
+
+Emm... https://github.com/sshyran/HBuilderX-quickapp, https://github.com/sshyran/uni-app, https://github.com/sshyran/wap2app ...what? Ok, maybe later...
+
+### [Gatsby](https://github.com/sshyran/gatsby)
+Free and open source framework based on React that helps developers build blazing fast websites and apps. Build blazing fast, modern apps and websites with React.
+
+### [Browserify](https://github.com/sshyran/browserify)
+**require('modules') in the browser (post.prod)**
+
+   +/- [Bytenode](github.com/sshyran/bytenode)  when dev.compiling Node side (pre.prod)... yes/no ???
+
+...so it's something like R.js, but with shrinkwrap magic
+
+Browserify will recursively analyze all the require() calls in your app in order to build a bundle you can serve up to the browser in a single <script> tag. So you can use a node-style require() to organize/shrinkwrap your browser code, and even load modules installed by 'npm install'.
+
+
+### [Lerna](https://github.com/sshyran/lerna)
+**Managing JavaScript projects with multiple packages.** 
+Lerna is a tool that optimizes the workflow around managing multi-package repositories with git and npm.
+
+Splitting up large codebases into separate independently versioned packages is extremely useful for code sharing. However, making changes across many repositories is messy and difficult to track, and testing across repositories gets complicated really fast.
+
+
+
+
+
