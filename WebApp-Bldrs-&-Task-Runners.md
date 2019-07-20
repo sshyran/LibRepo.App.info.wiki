@@ -67,6 +67,12 @@ Carter is a library that allows Nancy-esque routing for use with ASP.Net Core.
 ### [ mono ](https://github.com/sshyran/mono )
 Mono open source ECMA CLI, C# and .NET implementation. Also see [ Mono Dev Environments ](https://www.mono-project.com/docs/getting-started/development-environments/ )
 
+### [ MonoDevelop ](https://github.com/sshyran/monodevelop )
+Cross platform IDE for C#, F# and more
+
+### [  ](https://github.com/sshyran/ )
+
+
 ### [  ](https://github.com/sshyran/ )
 
 ### [  ](https://github.com/sshyran/ )
