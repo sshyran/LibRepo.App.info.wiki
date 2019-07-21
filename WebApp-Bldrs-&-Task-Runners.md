@@ -26,9 +26,13 @@ Emm... https://github.com/sshyran/HBuilderX-quickapp, https://github.com/sshyran
 ### [Gatsby](https://github.com/sshyran/gatsby)
 Free and open source framework based on React that helps developers build blazing fast websites and apps. Build blazing fast, modern apps and websites with React.
 
-### [ Vaadin-platform ](https://github.com/sshyran/vaadin-platform )
+### [ Vaadin Java EE platform ](https://github.com/sshyran/vaadin-platform )
 * [ LeafletJS Maps add-on ](https://github.com/sshyran/v-leaflet ) for Vaadin 
 * [ Example ](https://github.com/sshyran/vleafletexample ) project that uses v-leaflet to edit JPA entities in a basic Vaadin app
+* Vaadin [framework 8](https://github.com/sshyran/vaadin-framework-8 )
+* vaadin [ components ](https://github.com/sshyran/ )
+* Vaadin Java EE [ app example ](https://github.com/sshyran/cdiexample )
+* Vaadin [ Add-on which exports data ](https://github.com/sshyran/vaadin-exporter ) (in container) to an excel file
 
 [  ](https://github.com/sshyran/ )
 
