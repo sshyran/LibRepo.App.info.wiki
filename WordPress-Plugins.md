@@ -1,13 +1,11 @@
-# WordPressive ideas
+# WordPress Plugins
+> From the series of "WordPressive ideas"
 
 
 ## Plugins
 
 ### WPMU Dev Team
-[ In Post Ads ](https://github.com/sshyran/wpmudev-in-post-ads )
-In Post Ads puts advertisements where users are most engaged with your content.
-
-
+* [ In Post Ads ](https://github.com/sshyran/wpmudev-in-post-ads ). In Post Ads puts advertisements where users are most engaged with your content.
 
 
 
