@@ -29,6 +29,7 @@ Free and open source framework based on React that helps developers build blazin
 ### [ Vaadin Java EE platform ](https://github.com/sshyran/vaadin-platform )
 * [ LeafletJS Maps add-on ](https://github.com/sshyran/v-leaflet ) for Vaadin 
 * [ Example ](https://github.com/sshyran/vleafletexample ) project that uses v-leaflet to edit JPA entities in a basic Vaadin app
+* Vaadin [  OpenLayers 3 wrapper ](https://github.com/sshyran/Open-Layers-3-wrap-for-Vaadin-8 )
 * Vaadin [framework 8](https://github.com/sshyran/vaadin-framework-8 )
 * vaadin [ components ](https://github.com/sshyran/ )
 * Vaadin Java EE [ app example ](https://github.com/sshyran/cdiexample )
