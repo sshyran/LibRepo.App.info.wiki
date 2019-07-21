@@ -26,6 +26,12 @@ Emm... https://github.com/sshyran/HBuilderX-quickapp, https://github.com/sshyran
 ### [Gatsby](https://github.com/sshyran/gatsby)
 Free and open source framework based on React that helps developers build blazing fast websites and apps. Build blazing fast, modern apps and websites with React.
 
+### [ Vaadin-platform ](https://github.com/sshyran/vaadin-platform )
+* [ LeafletJS Maps add-on ](https://github.com/sshyran/v-leaflet ) for Vaadin 
+* [ Example ](https://github.com/sshyran/vleafletexample ) project that uses v-leaflet to edit JPA entities in a basic Vaadin app
+
+[  ](https://github.com/sshyran/ )
+
 ### [Browserify](https://github.com/sshyran/browserify)
 **require('modules') in the browser (post.prod)**
 
@@ -70,7 +76,7 @@ Mono open source ECMA CLI, C# and .NET implementation. Also see [ Mono Dev Envir
 ### [ MonoDevelop ](https://github.com/sshyran/monodevelop )
 Cross platform IDE for C#, F# and more
 
-### [  ](https://github.com/sshyran/ )
+
 
 
 ### [  ](https://github.com/sshyran/ )
