@@ -33,6 +33,7 @@ Free and open source framework based on React that helps developers build blazin
 * vaadin [ components ](https://github.com/sshyran/ )
 * Vaadin Java EE [ app example ](https://github.com/sshyran/cdiexample )
 * Vaadin [ Add-on which exports data ](https://github.com/sshyran/vaadin-exporter ) (in container) to an excel file
+* Also see: [ free Vaadin resources, components and apps ](https://vaadin.com/components)
 
 [  ](https://github.com/sshyran/ )
 
@@ -82,7 +83,8 @@ Cross platform IDE for C#, F# and more
 
 
 
+[  ](  )
 
-### [  ](https://github.com/sshyran/ )
+[  ](https://github.com/sshyran/ )
 
 ### [  ](https://github.com/sshyran/ )
